@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>skillswap — trade skills, not money</title>
+  <meta name="description" content="SkillSwap: teach what you know, learn what you don't. Swap skills with people near you — no money involved." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%2317532F'/%3E%3Cpath d='M28 38h34l-9-9M72 62H38l9 9' stroke='%23C7F071' stroke-width='9' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="wordmark" href="#/" aria-label="skillswap home">
+        <span class="wordmark-cube" aria-hidden="true">
+          <svg viewBox="0 0 100 100" width="18" height="18"><path d="M24 36h38l-10-10M76 64H38l10 10" stroke="#C7F071" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        skillswap
+      </a>
+      <nav class="main-nav" aria-label="Main">
+        <a href="#/" data-nav="home">Home</a>
+        <a href="#/explore" data-nav="explore">Explore</a>
+        <a href="#/requests" data-nav="requests">Requests <span class="nav-badge" id="nav-request-badge" hidden>0</span></a>
+        <a href="#/messages" data-nav="messages">Messages</a>
+      </nav>
+      <a class="me-chip" href="#/profile" data-nav="profile" aria-label="My profile">
+        <span class="avatar avatar-sm" id="me-avatar" aria-hidden="true">DB</span>
+        <span class="me-chip-text"><strong id="me-name">Dibias Boro</strong><small>My profile</small></span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main" class="page" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="wordmark wordmark-footer">skillswap</p>
+      <p>Teach what you know. Learn what you don't. No money, just people helping people grow.</p>
+      <p class="footer-small">Built with zero dependencies · Node + vanilla JS · Demo data — delete <code>data/db.json</code> to reset.</p>
+    </div>
+  </footer>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" aria-live="polite" aria-atomic="false"></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
