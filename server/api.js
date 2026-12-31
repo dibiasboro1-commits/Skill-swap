@@ -174,6 +174,10 @@ export const api = {
   },
 
   updateProfile(id, body) {
+    // Until real auth exists, only the demo user profile is editable.
+    // Prevents IDOR: editing someone else's profile by guessing an id.
+    if (id !== ME_ID)
+      return { status: 403, body: { error: "You can only edit your own profile" } };
     const db = loadDb();
     const p = db.profiles.find((x) => x.id === id);
     if (!p) return { status: 404, body: { error: "Profile not found" } };
